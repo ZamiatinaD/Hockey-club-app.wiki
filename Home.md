@@ -19,7 +19,7 @@ This app takes care of 2 class hierarchies:
 And an additional Tickets class with the unidirectional associations with the Game schedule. 
 
 
-A list of the information management tasks that the app should support(C-Create/R-Retrieve/U-Update/D-Delete):
+## A list of the information management tasks that the app should support(C-Create/R-Retrieve/U-Update/D-Delete):
 
 ### Manage team members:
 1. R team members
