@@ -14,16 +14,31 @@ The app supports the four standard data management operations (C-Create/R-Retrie
 
 This app takes care of 2 class hierarchies: 
 
-1. The simple segmentation of Team Members into Leaders by season.
-2. The segmentation of Events into Trainings, Games and Meetings.
-And an additional Tickets class with the unidirectional associations with the Games timetable. 
+1. The simple segmentation of Team Members into Forwards, Defense and Goalies.
+2. The segmentation of Events into Training, Games and Meetings.
+And an additional Tickets class with the unidirectional associations with the Game schedule. 
 
 
 A list of the information management tasks that the app should support(C-Create/R-Retrieve/U-Update/D-Delete):
 
-### 1-4. Manage team members (R/U/C/D)
-5-8. Manage tickets (R/U/C/D)
-9-12. Manage events (R/U/C/D)
-13-16. R training timetable, R game timetable, R meetings
-17. R all events
-18. R leaders by season
+### Manage team members:
+1. R team members
+2. C team member
+3. U team member
+4. D team member
+5. R Forwards
+6. R Defense 
+7. R Goalies
+### Manage events 
+8. R all events
+9. R Training schedule 
+10. R Game schedule 
+11. R Meetings
+12. C event
+13. U event
+14. D event
+### Manage tickets 
+15. R my tickets
+16. C my ticket
+17. U my ticket
+18. D my ticket
