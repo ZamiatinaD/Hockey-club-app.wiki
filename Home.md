@@ -16,9 +16,9 @@ The application is designed to organize the activities of the club. It is intend
 This app takes care of 2 class hierarchies: 
 
 1. The simple segmentation of Team Members into Forwards, Defense and Goalies.
-2. The segmentation of Events into Training, Games and Meetings.
-And an additional Tickets class with the unidirectional associations with the Game schedule. 
+2. The segmentation of Events into Training, Games and Meetings. Events have further features such as the attribute Participants for Meetings, attribute Enemy team for Games and the attribute Location for Training. 
 Furthermore, there are unidirectional associations between Team members and Event participants.
+
 
 ## A list of the information management tasks that the app should support(C-Create/R-Retrieve/U-Update/D-Delete):
 
