@@ -11,6 +11,7 @@ The Mission of the Club is to provide instruction and competitive ice hockey for
 ## Purpose of the app.
 The main purpose of the application is to provide information about team members, schedule, events, tickets.. 
 The app supports the four standard data management operations (C-Create/R-Retrieve/U-Update/D-Delete). 
+The application is designed to organize the activities of the club. It is intended for use by club members and people involved in it (managers, trainers, fan group).
 
 This app takes care of 2 class hierarchies: 
 
